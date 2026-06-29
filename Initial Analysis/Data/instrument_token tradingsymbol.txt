@@ -1,0 +1,31 @@
+instrument_token tradingsymbol                       name exchange
+237              98049           BEL         BHARAT ELECTRONICS      NSE
+775             595969       CPSEETF                   CPSE ETF      NSE
+811             633601          ONGC  OIL AND NATURAL GAS CORP.      NSE
+2073           2197761      NLCINDIA                  NLC INDIA      NSE
+2737           2977281          NTPC                       NTPC      NSE
+3530           3834113     POWERGRID           POWER GRID CORP.      NSE
+3632           3924993          NMDC                       NMDC      NSE
+3923           4454401          NHPC                       NHPC      NSE
+3927           4464129           OIL                  OIL INDIA      NSE
+4241           4834049          SJVN                       SJVN      NSE
+4650           5215745     COALINDIA                 COAL INDIA      NSE
+4996           5506049    COCHINSHIP            COCHIN SHIPYARD      NSE
+7557           8042241          NBCC               NBCC (INDIA)      NSE
+
+-----
+
+instrument_token tradingsymbol                   name exchange
+0             261889    FEDERALBNK           FEDERAL BANK      NSE
+1             341249      HDFCBANK              HDFC BANK      NSE
+2             492033     KOTAKBANK    KOTAK MAHINDRA BANK      NSE
+3             579329    BANDHANBNK           BANDHAN BANK      NSE
+4             779521          SBIN    STATE BANK OF INDIA      NSE
+5            1195009    BANKBARODA         BANK OF BARODA      NSE
+6            1270529     ICICIBANK             ICICI BANK      NSE
+7            1346049    INDUSINDBK          INDUSIND BANK      NSE
+8            1510401      AXISBANK              AXIS BANK      NSE
+9            2730497           PNB   PUNJAB NATIONAL BANK      NSE
+10           2863105    IDFCFIRSTB        IDFC FIRST BANK      NSE
+11           2928385      BANKBEES  NIP IND ETF BANK BEES      NSE
+12           5436929        AUBANK  AU SMALL FINANCE BANK      NSE
